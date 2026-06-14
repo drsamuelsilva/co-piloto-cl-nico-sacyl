@@ -1,0 +1,6 @@
+{
+  "name": "Co-piloto Clínico SACYL",
+  "description": "Aplicativo móvel de suporte à decisão clínica em tempo real para Médicos de Família e Comunidade (MFyC) do SACYL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
